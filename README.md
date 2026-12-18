@@ -37,4 +37,4 @@ e digite um CEP válido no formulário de contato.
 ## Autor
 
 Patrick Ferreira da Silva — [GitHub](https://github.com/PatrickSilva04) ·
-[LinkedIn](https://www.linkedin.com/in/patrick-ferreira-a04a55155/)
+[LinkedIn](https://www.linkedin.com/in/patrickferreirasilva/)
